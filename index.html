@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OYEsuraj - Official Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.jpg" alt="OYEsuraj Logo" class="logo-image">
+                <span class="logo-text">OYEsuraj</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#support">Support</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="title">OYEsuraj</h1>
+                <p class="tagline">“Turn them into crates! Putting smiles on faces.”</p>
+                <a href="https://www.youtube.com/channel/UC0Xn2waUq4quahGCqPREM9w?sub_confirmation=1" target="_blank" class="cta-button">Subscribe Now</a>
+            </div>
+        </section>
+
+        <section id="featured-video">
+            <h2>Featured Video</h2>
+            <div class="video-container">
+                <div class="video-link-card" onclick="openVideo('https://youtu.be/j0qXUlNNhQc?feature=shared')">
+                    <div class="video-thumbnail">
+                        <img src="https://img.youtube.com/vi/j0qXUlNNhQc/maxresdefault.jpg" alt="Featured Video" onerror="this.src='https://img.youtube.com/vi/j0qXUlNNhQc/hqdefault.jpg'">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <p>FEATURED VIDEO</p>
+                    <span class="watch-on-youtube">Watch on YouTube</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="videos">
+            <h2>Videos</h2>
+            <div class="category">
+                <h3>Gaming (Free Fire)</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://www.youtube.com/live/7kr3AKrBVY0?feature=shared')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/7kr3AKrBVY0/maxresdefault.jpg" alt="Free Fire Gameplay" onerror="this.src='https://img.youtube.com/vi/7kr3AKrBVY0/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>FREE FIRE GAMEPLAY</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://youtu.be/11K_iEAkicc?feature=shared')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/11K_iEAkicc/maxresdefault.jpg" alt="New Free Fire Event" onerror="this.src='https://img.youtube.com/vi/11K_iEAkicc/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>NEW FREE FIRE EVENT</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="category">
+                <h3>Cricket Tributes</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://youtu.be/vrVXzeRgwfQ')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/vrVXzeRgwfQ/maxresdefault.jpg" alt="MS Dhoni Tribute" onerror="this.src='https://img.youtube.com/vi/vrVXzeRgwfQ/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>MS DHONI TRIBUTE</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://youtu.be/l13iC7Ya_Ng?feature=shared')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/l13iC7Ya_Ng/maxresdefault.jpg" alt="Virat Kohli Tribute" onerror="this.src='https://img.youtube.com/vi/l13iC7Ya_Ng/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>VIRAT KOHLI TRIBUTE</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="category">
+                <h3>Fun with Pets & Lifestyle</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://youtu.be/_3S0JiQMHWU?feature=shared')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/_3S0JiQMHWU/maxresdefault.jpg" alt="Fun with Dog" onerror="this.src='https://img.youtube.com/vi/_3S0JiQMHWU/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>FUN WITH DOG</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-link-card" onclick="openVideo('https://youtu.be/j2AR-wydgQw')">
+                            <div class="video-thumbnail">
+                                <img src="https://img.youtube.com/vi/j2AR-wydgQw/maxresdefault.jpg" alt="A Day in My Life" onerror="this.src='https://img.youtube.com/vi/j2AR-wydgQw/hqdefault.jpg'">
+                                <div class="play-button">▶</div>
+                            </div>
+                            <p>A DAY IN MY LIFE VLOG</p>
+                            <span class="watch-on-youtube">Watch on YouTube</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 data-aos="fade-up">About Suraj</h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/logo.jpg" alt="OYEsuraj Profile Image" class="profile-image">
+                <div class="bio">
+                    <h3>The Man Behind the Laughs</h3>
+                    <p>Hey everyone, I'm Suraj! I started this channel back in 2017 as a fun project to share my love for gaming and cricket. It's been an amazing journey, and I'm so grateful for every single one of you who has joined me along the way.</p>
+                    <p>We hit our first major milestone of 1,000 subscribers in 2021, and it's all thanks to your incredible support. My goal is to keep creating content that makes you laugh, and to build a community where everyone feels welcome.</p>
+                    <p>When I'm not making videos, you can find me playing with my pets, exploring new places, or just chilling out with friends and family. Thanks for being a part of the OYEsuraj family!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="community">
+            <h2 data-aos="fade-up">Join the Community</h2>
+            <div class="testimonials" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-card">
+                    <p>"OYEsuraj's videos always make my day! So entertaining and fun."</p>
+                    <span>- Aaditya (E-sport player)</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The best Free Fire content out there. Keep it up, Suraj!"</p>
+                    <span>Sahil Upadhyay (Subscriber) </span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I love the cricket tributes! So much passion and respect."</p>
+                    <span>- Om (Subscriber)</span>
+                </div>
+            </div>
+            <div class="community-cta" data-aos="fade-up" data-aos-delay="400">
+                <h3>Got a Video Idea?</h3>
+                <p>I'm always looking for new ideas for videos. If you have a suggestion, I'd love to hear it! Drop me a line on my social media or send me an email.</p>
+                <div class="social-links">
+                    <a href="https://www.youtube.com/@OYEsuraj" target="_blank">YouTube</a>
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="mailto:surajsg0004@gmail.com">Email</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="support">
+            <h2 data-aos="fade-up">Support Me</h2>
+            <div class="support-content" data-aos="fade-up" data-aos-delay="200">
+                <p>If you enjoy my content and would like to support my work, you can make a donation via UPI. Your support helps me create better content and continue this journey!</p>
+                <div class="upi-details">
+                    <h3>UPI ID</h3>
+                    <div class="upi-id">
+                        <span class="upi-text">surajsg004@okhdfcbank</span>
+                        <button class="copy-btn" onclick="copyUPI()">Copy</button>
+                    </div>
+                    <p class="support-note">Every contribution, no matter how small, means the world to me! 🙏</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 data-aos="fade-up">Get in Touch</h2>
+            <form action="mailto:surajsg0004@gmail.com" method="post" enctype="text/plain" data-aos="fade-up" data-aos-delay="200">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="cta-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
